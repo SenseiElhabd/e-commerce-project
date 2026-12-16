@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Phone Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">Phone<span>Shop</span></a>
+            <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="phones.html">Phones</a>
+            <a href="accessories.html">Accessories</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html" class="active" aria-current="page">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <section class="page-heading">
+            <h1>Contact Us</h1>
+            <p>Have a question about a product? We would love to hear from you.</p>
+        </section>
+        <div class="contact-grid">
+            <section class="content-panel">
+                <h2>Send a message</h2>
+                <p class="note">Demo form only. No messages are sent or stored.</p>
+                <form id="contact-form">
+                    <label for="name">Full name</label>
+                    <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+                    <label for="email">Email address</label>
+                    <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+                    <button class="button" type="submit">Send message (demo)</button>
+                    <p id="form-status" role="status" class="note"></p>
+                </form>
+            </section>
+            <section class="content-panel">
+                <h2>Contact information</h2>
+                <p><strong>Email:</strong> hello@example.com</p>
+                <p><strong>Phone:</strong> +1 555 010 0000</p>
+                <p><strong>Hours:</strong> Monday to Friday, 9 AM – 5 PM</p>
+                <p class="note">Example contact details for this demo website.</p>
+            </section>
+        </div>
+        <script>
+            // This is a static website, so the form does not send data.
+            document.getElementById('contact-form').addEventListener('submit', function (event) {
+                event.preventDefault();
+                document.getElementById('form-status').textContent = 'Demo complete. Your message was not sent.';
+            });
+        </script>
+    </main>
+    <footer class="site-footer">
+        <div class="container">&copy; 2026 Phone Shop. All rights reserved. | Demo store</div>
+    </footer>
+</body>
+</html>
